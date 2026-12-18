@@ -5,3 +5,39 @@
 @media(max-width:1050px){.page-wrap{padding:29px 27px}.topbar{padding:0 27px}.hero-art{right:12px;opacity:.8}.stat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.sidebar{transform:translateX(-105%);transition:transform .25s;box-shadow:12px 0 35px #193b2b18}.sidebar.open{transform:translateX(0)}.close-menu,.menu-toggle{display:block}.scrim{display:block;position:fixed;inset:0;background:#152a1d70;z-index:15}.main-area{margin-left:0}.topbar{height:59px;padding:0 17px}.menu-toggle{padding:3px}.breadcrumb{font-size:10px}.top-stats{gap:10px}.top-stats span{font-size:9px}.page-wrap{padding:25px 17px 32px}.footer{padding:15px 10px}.welcome-row h1,.page-intro h1{font-size:25px}.hero-card{padding:23px 21px;min-height:235px}.hero-card h2{font-size:27px}.hero-art{right:-85px;opacity:.32}.hero-copy{max-width:300px}.mascot{font-size:38px}.two-col{grid-template-columns:1fr}.skill-grid{gap:9px}.skill-card{padding:12px;gap:9px}.skill-icon{width:39px;height:39px}.skill-card-text b{font-size:11px}.skill-card-text>small{font-size:9px}.skill-arrow{width:16px}.stat-card{padding:12px}.stat-icon{width:31px;height:31px}.path-banner,.report-hero{padding:19px}.path-emoji,.report-medal{font-size:40px}.badge-grid{grid-template-columns:repeat(2,1fr)}.page-intro p{font-size:11px}.skill-hero-emoji{font-size:32px;margin-right:0}.lesson-panel{padding:17px}.lesson-header h1{font-size:19px}.top-stats span:first-child{display:none}}
 @media(max-width:420px){.skill-grid{grid-template-columns:1fr}.stat-grid{gap:8px}.stat-card strong{font-size:17px}.section-heading h2{font-size:17px}.text-button{font-size:9px}.skill-hero{gap:10px;padding:14px}.skill-hero-emoji{display:none}.lesson-xp{font-size:8px}.lesson-row{gap:9px;padding:11px}.choice-grid{gap:7px}.flashcard{min-height:245px}.vocab-summary{gap:10px;padding:14px}.vocab-progress{width:42%}}
+
+/* Reading-first release */
+.nav-item:disabled{opacity:1;color:#aeb8b0;background:transparent}
+.nav-item.nav-locked:hover{background:#fafbfa}
+.nav-lock{margin-left:auto;display:inline-flex;align-items:center;gap:4px;color:#a6b1a8;font-size:8px;font-weight:800}
+.skill-card-locked{opacity:.72;background:#fbfcfb;border-style:dashed}
+.skill-card-locked:hover{transform:none;box-shadow:none}
+.skill-card-locked .skill-icon{background:#f0f2f0!important;color:#9da8a0!important}
+.skill-card-locked .skill-card-text>small{color:#9aa59d}
+.coming-soon,.world-lock{display:inline-flex;align-items:center;gap:5px;border-radius:20px;padding:6px 8px;background:#f1f3f1;color:#89958c;font-size:8px;font-weight:900;white-space:nowrap}
+.reading-path-summary{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 17px}
+.reading-path-summary>div:first-child{display:flex;flex-direction:column;min-width:115px}
+.reading-path-summary>div:first-child b{font-family:Nunito,sans-serif;font-size:20px;color:#287653}
+.reading-path-summary>div:first-child span{font-size:9px;color:#8b988f}
+.reading-path-track{flex:1}
+.world-list{display:flex;flex-direction:column;gap:15px}
+.world-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px}
+.world-current{border-color:#b8d9c1;box-shadow:0 5px 18px #31533b08}
+.world-locked{opacity:.68;background:#fbfcfb}
+.world-head{display:flex;align-items:center;gap:12px;margin-bottom:15px}
+.world-emoji{width:45px;height:45px;display:grid;place-items:center;background:#eef6ef;border-radius:14px;font-size:25px}
+.world-title{flex:1;min-width:0}
+.world-title h2{font-family:Nunito,sans-serif;font-size:17px;margin:3px 0}
+.world-title p{font-size:10px;color:#8b988f;margin:0}
+.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.chapter-tile{display:flex;align-items:center;gap:9px;text-align:left;min-width:0;padding:11px;border:1px solid #e8eee8;background:#fbfcfb;border-radius:11px;color:#637268}
+.chapter-tile:disabled{cursor:not-allowed;opacity:.72}
+.chapter-tile.chapter-active{background:#f4faf5;border-color:#d5e9d9;color:#3b7850}
+.chapter-tile.chapter-active:hover{border-color:#8cbd99}
+.chapter-tile.chapter-done{background:#edf7ee;border-color:#c9e3ce}
+.chapter-number{width:27px;height:27px;flex-shrink:0;border-radius:9px;background:#edf1ed;display:grid;place-items:center}
+.chapter-active .chapter-number{background:#dff0e2;color:#398257}
+.chapter-name{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.chapter-name small{font-size:7px;letter-spacing:1px;color:#9aa69d;font-weight:900}
+.chapter-name b{font-size:10px;line-height:1.3}
+@media(max-width:600px){.reading-path-summary{flex-wrap:wrap;gap:10px}.reading-path-track{min-width:100%;order:3}.chapter-grid{grid-template-columns:1fr}.world-card{padding:13px}.world-head{gap:9px}.world-emoji{width:39px;height:39px}.world-title h2{font-size:15px}.coming-soon{font-size:7px;padding:5px 6px}}

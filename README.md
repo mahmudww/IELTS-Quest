@@ -5,9 +5,9 @@ A playful, browser-based IELTS General Training practice platform built with Rea
 ## What's included
 
 - Dashboard with XP, milestone progress, skill cards and daily quest preview
-- Learning path for Band 5.0, 5.5, 6.0, 6.5 and 7.0 milestones
-- Listening, Reading, Writing and Speaking practice zones
-- Strategy lessons and short practice activities
+- Reading-first learning path with five worlds and 20 chapter placeholders from Band 5.0 to 7.0
+- Reading practice zone is available; Listening, Writing and Speaking are visibly marked Coming Soon and disabled
+- Band 5.0 Reading foundation lessons with strategy explanations and short English practice activities
 - Vocabulary flashcards
 - Mini checkpoint tests
 - Achievement badges and progress report
@@ -17,7 +17,7 @@ A playful, browser-based IELTS General Training practice platform built with Rea
 
 IELTS Quest is an independent learning companion, not an official IELTS product. XP, lesson completion and milestones are gamification features; they are not IELTS band scores or official score predictions. Official band estimates require assessment against IELTS criteria and appropriately designed test tasks.
 
-The first version uses sample practice content. Expand and quality-check the question bank before presenting it as a complete preparation course. Listening and Speaking activities are currently guided text-based practice; they are not yet full audio tests or automatic speech assessments.
+The current release is a Reading-first foundation. The Band 5.0 world contains four playable foundation lessons; the remaining 16 chapters are roadmap placeholders and are locked until their learning content is developed. Listening, Writing and Speaking are shown as Coming Soon and cannot be opened. The question bank is sample practice content and must be expanded and quality-checked before this is presented as a complete IELTS preparation course.
 
 ## Requirements
 
@@ -41,52 +41,11 @@ npm run build
 
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repository named `ielts-quest` (or change the Vite `base` setting if you choose another repository name).
-2. Upload the contents of this project to the repository.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **GitHub Actions**.
-5. Add the workflow below as `.github/workflows/deploy.yml`.
-6. Push to the `main` branch. GitHub Actions will build and publish the site.
+This repository is configured for `mahmudww/IELTS-Quest` and GitHub Pages. Keep `base: "/IELTS-Quest/"` in `vite.config.js` unchanged.
 
-```yaml
-name: Deploy IELTS Quest
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-      - run: npm install
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./dist
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-```
-
-If the repository name is different from `ielts-quest`, edit `base: "/ielts-quest/"` in `vite.config.js` to match the repository name, including the leading and trailing slash.
+1. Replace the repository files with this project version and push the changes to the `main` branch.
+2. In GitHub, open **Settings → Pages** and confirm the source is **GitHub Actions**.
+3. The existing workflow in `.github/workflows/deploy.yml` will build and deploy the site after the push.
 
 ## Progress storage
 
